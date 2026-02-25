@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+
+</head>
+<body>
+    <main class="space-y-15">
+        <div class="w-100 h-100 rounded-full mx-auto mt-20 bg-cyan-800 flex items-center justify-center flex-col gap-5">
+            <p id="time" class="text-white text-4xl">00:00:00</p>
+            <div>
+                <button id="start" class="button-design bg-green-600 active:bg-green-700">Start</button>
+                <button id="stopp" class="button-design bg-yellow-600 active:bg-yellow-700">Stop</button>
+                <button id="reset" class="button-design bg-red-600 active:bg-red-700">Reset</button>
+            </div>
+        </div>
+
+        <div class=" mx-auto w-100 p-5 h-35 rounded-lg bg-pink-300 flex flex-col justify-center items-center">
+            <form action="" class="relative">
+                <label for="age " class="text-xl text-white font-semibold">Enter your age : </label>
+                <input class=" px-3 py-2 border-gray-500 bg-white text-gray-900 border-2 rounded-xl" id="age" type="text" placeholder="18..." required>
+                <br>
+                <small id="red" class="text-red-500 absolute bottom-7 right-3 hidden">Input must be number (18-50).</small>
+                <input class="button-design bg-fuchsia-600 mt-1" type="submit" id="submit" value="Submit">
+            </form>
+        </div>
+    </main>
+    <script src="./index.js"></script>
+</body>
+</html>
